@@ -1,0 +1,109 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geolocation Finder</title>
+    <script src="GeolocationFinder.js" defer></script>
+</head>
+<body>
+    <div>
+    <h1>Geolocation Finder with positionStack</h1>
+    <button id="find-location">Find Location</button>
+    <h1 id="output"></h1>
+    </div>
+
+     
+    <div>
+    <h1>Reverse Geocoding with positionStack</h1>
+    <input id="longitude" placeholder="input longitude">
+    <input id="latitude" placeholder="input latitude">
+    <button id="find-reverse-location">Find Location</button>
+    <h1 id="reverse-output"> </h1>
+    </div>
+
+     <div>
+    <h1>Weather Information with OpenWeatherMap</h1>
+    <button id="weather-info">Get Weather Info</button>
+    <input id="longitude" placeholder="Longitude">
+    <input id="latitude" placeholder="Latitude">
+    <h1 id="weather-output"></h1>
+     </div>
+
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Dynamic List with Event Delegation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    button {
+      padding: 8px 12px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    ul {
+      margin-top: 20px;
+      padding: 0;
+    }
+    li {
+      list-style: none;
+      padding: 6px;
+      border: 1px solid #ccc;
+      margin-bottom: 5px;
+      cursor: pointer;
+    }
+    li:hover {
+      background-color: #f9f9f9;
+    }
+  </style>
+</head>
+<body>
+  <button id="add-btn">Add Item</button>
+  <ul id="item-list"></ul>
+  <script>
+    const addBtn = document.getElementById('add-btn');
+    const itemList = document.getElementById("item-list");
+    let itemCount = 0;
+    addBtn.addEventListener("click", () => {
+        itemCount++;
+        const itemNum = document.createElement("li");
+        itemNum.textContent = `Item ${itemCount}`;
+        itemList.appendChild(itemNum);
+    })
+  </script>
+</body>
+</html> 
+
+
+
+
+
+
+
+
+

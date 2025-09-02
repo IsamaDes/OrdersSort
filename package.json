@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "chartjs-node-canvas": "^5.0.0",
+    "csv-parser": "^3.2.0",
+    "fs": "^0.0.1-security",
+    "gtts": "^0.2.1",
+    "openai": "^5.12.2"
+  }
+}
